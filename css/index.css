@@ -269,8 +269,8 @@ p{
 .eagle-card2 {
   --card-bg: url("../card_background/eaglewyvern_midashi2.png");
 }
-.galacta-card {
-  --card-bg: url("../card_background/galactabird_midashi.png");
+.eaglebust-card {
+  --card-bg: url("../card_background/eaglebust_midashi.png");
 }
 
 @media screen and (max-width: 768px) {
@@ -320,7 +320,7 @@ p{
   .eagle-card2 {
     --card-bg: url("../card_background/eaglewyvern_midashi2_iphone.png");
   }
-  .galacta-card {
-    --card-bg: url("../card_background/galactabird_midashi_iphone.png");
+  .eaglebust-card {
+    --card-bg: url("../card_background/eaglebust_midashi_iphone.png");
   }
 }

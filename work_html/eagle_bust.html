@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品詳細</title>
+  <link rel="stylesheet" href="../work_css/eagle_wyvern.css"><link rel="stylesheet" href="../work_css/common.css">
+</head>
+<script src="../jquery.js"></script>
+<script>
+  $(function() {
+    // 作品画像の切り替え
+    $('.thumbnail').on('click', function() {
+
+    // 選択されたサムネイルの画像パスを取得
+      var imageSrc = $(this).find('img').attr('src');
+
+    // 大きな画像を変更
+      $('#main-product-image').attr('src', imageSrc);
+
+    // 選択状態を変更
+      $('.thumbnail').removeClass('active');
+      $(this).addClass('active');
+
+    });
+
+    // ハンバーガーメニュー開閉
+    $('.hamburger-btn').on('click', function() {
+      $(this).toggleClass('active');
+      $('.nav-menu').toggleClass('active');
+    });
+
+    // アコーディオンメニュー開閉
+    $('.arrow-btn').on('click', function(e) {
+      e.stopPropagation();
+      $(this).toggleClass('open');
+      $(this).closest('.has-submenu').find('.submenu').slideToggle(300);
+    });
+
+  });
+</script>
+<body>
+
+  <!-- ★追加: 画面左上 戻るボタン -->
+  <a href="javascript:history.back();" class="back-btn" aria-label="前のページに戻る">
+    <span></span>
+  </a>
+
+  <!-- ★ここから下を <div class="main-content"> で囲む -->
+  <div class="main-content">
+    <div id="profile">
+    <p>ー <span class="standard_title">BASIC INFORMATION</span> ー</p>
+<div class="product-gallery">
+
+  <!-- 大きく表示する画像 -->
+  <div class="product-gallery-main">
+    <img
+      id="main-product-image"
+      src="../product_image/eagle_bust.png"
+      alt="猛禽竜"
+    >
+  </div>
+
+  <!-- サムネイル一覧 -->
+  <div class="product-gallery-thumbnails">
+
+    <button class="thumbnail active" type="button">
+      <img src="../product_image/eagle_bust.png" alt="画像1">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_bust02.png" alt="画像2">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_bust03.png" alt="画像3">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_bust04.png" alt="画像4">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_bust05.png" alt="画像4">
+    </button>
+
+  </div>
+</div>
+    ・作品名：「 ミニ鷲胸像 」（英名：「Mini Eagle Bust」）<br>
+    ・作者名：由貴（よしき）<br>
+    ・制作年月：２０２５年９月〜２０２５年１０月<br>
+    ・技法 / 素材 / 仕様：デジタル造形 / ABS / 胸像<br>
+    ・寸法（本体サイズ）：未定×未定×未定mm
+    </div>
+
+    <div class="contents_01"> 
+      <p>ー <span class="standard_title">WORK SUMMARY</span> ー</p>
+      <div class="message">
+      <br>２０２５年９月から制作を開始し、同年１０月まで制作。<br>
+      </div>
+    </div>
+
+    <div class="contents_01"> 
+      <p>ー <span class="standard_title">SCULPT</span> ー</p>
+      <div class="message">
+      
+      <br>
+      </div>
+    </div>
+
+    <br><br><br><br>
+  </div>
+
+</body>
+</html>
