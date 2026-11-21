@@ -41,9 +41,12 @@ h2{
 img{
   margin-top: 20px;
   margin-bottom: 5px;
-  max-width: 600px;
+  max-width: 590px;
   width: 100%;
+}
 
+.normal_img{
+  border: 2px solid gainsboro;
 }
 
 .work_link{
@@ -116,10 +119,72 @@ p{
   background-color: transparent;
 }
 
+/* =================================
+   作品画像ギャラリー
+================================= */
 
+/* ギャラリー全体 */
+.product-gallery {
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto 30px;
+}
 
+/* メイン画像の表示枠 */
+.product-gallery-main {
+  width: 590px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border: 2px solid gainsboro;
+  box-sizing: border-box;
+  overflow: hidden;
+}
 
+/* メイン画像 */
+.product-gallery-main img {
+  width: 100%;
+  max-width: 590px;
+  object-fit: contain;
+  margin: 0 auto;
+}
 
+/* サムネイル一覧 */
+.product-gallery-thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px auto 0;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+
+/* サムネイルのボタン */
+.thumbnail {
+  flex: 0 0 110px;
+  height: 100px;
+  padding: 3px;
+  background-color: white;
+  border: 2px solid gainsboro;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* サムネイル画像 */
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  margin: 0;
+}
+
+/* 選択中のサムネイル */
+.thumbnail.active {
+  border: 3px solid steelblue;
+}
 
 
     /* ==========================================
@@ -163,11 +228,29 @@ p{
     width: 300px;
   }
 
-
   .catch {
     font-size: 12px !important;
     display: block;
     margin-top: 5px;
+  }
+
+  .product-gallery {
+    width: 100%;
+  }
+
+  .product-gallery-main {
+    height: 350px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .product-gallery-thumbnails {
+    justify-content: center;
+  }
+
+  .thumbnail {
+    flex: 0 0 85px;
+    height: 80px;
   }
 }
 

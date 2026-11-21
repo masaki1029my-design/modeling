@@ -40,31 +40,6 @@ h1 {
   color: tomato;
 }
 
-.backhome {
-  margin-top: 100px;
-  text-align: center;
-  margin-bottom: 100px;
-  margin: 0 auto;
-}
-
-.backhome a {
-  color: whitesmoke;
-  font-family: Georgia, 'Times New Roman', Times, serif;
-  font-size: 30px;
-  text-decoration: none;
-  padding: 30px 50px;
-  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
-  background-color: #333333;
-  border: 3px solid #333;
-  border-radius: 20px;
-}
-
-.backhome a:hover {
-  color: whitesmoke;
-  background-color: gray;
-  border: 3px solid white;
-}
-
 .line {
   border-top: 3px dashed #333333;
 }
@@ -90,7 +65,7 @@ h1 {
   left: 20px;
   width: 45px;
   height: 45px;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: steelblue;
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 50%;
   z-index: 100;
@@ -102,7 +77,7 @@ h1 {
 }
 
 .back-btn:hover {
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: rgb(57, 108, 149);
 }
 
 /* 矢印（＜）の描画 */
@@ -110,8 +85,8 @@ h1 {
   display: block;
   width: 10px;
   height: 10px;
-  border-top: 2px solid #ffffff;
-  border-left: 2px solid #ffffff;
+  border-top: 4px solid #ffffff;
+  border-left: 4px solid #ffffff;
   transform: rotate(-45deg);
   margin-left: 3px;
 }

@@ -6,9 +6,23 @@
   <title>作品詳細</title>
   <link rel="stylesheet" href="../work_css/eagle_wyvern.css"><link rel="stylesheet" href="../work_css/common.css">
 </head>
-<script src="jquery.js"></script>
+<script src="../jquery.js"></script>
 <script>
   $(function() {
+    // 作品画像の切り替え
+    $('.thumbnail').on('click', function() {
+
+    // 選択されたサムネイルの画像パスを取得
+      var imageSrc = $(this).find('img').attr('src');
+
+    // 大きな画像を変更
+      $('#main-product-image').attr('src', imageSrc);
+
+    // 選択状態を変更
+      $('.thumbnail').removeClass('active');
+      $(this).addClass('active');
+
+    });
 
     // ハンバーガーメニュー開閉
     $('.hamburger-btn').on('click', function() {
@@ -36,8 +50,45 @@
   <div class="main-content">
     <div id="profile">
     <p>ー <span class="standard_title">BASIC INFORMATION</span> ー</p>
-    <img src="../product_image/eagle_wyvern.png" alt="eaglewyvern"><br>
-    ・作品名：「　猛禽竜　」（英名：「Eagle Wyvern」）<br>
+<!-- 作品画像ギャラリー -->
+<div class="product-gallery">
+
+  <!-- 大きく表示する画像 -->
+  <div class="product-gallery-main">
+    <img
+      id="main-product-image"
+      src="../product_image/eagle_wyvern.png"
+      alt="猛禽竜"
+    >
+  </div>
+
+  <!-- サムネイル一覧 -->
+  <div class="product-gallery-thumbnails">
+
+    <button class="thumbnail active" type="button">
+      <img src="../product_image/eagle_wyvern.png" alt="画像1">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern02.png" alt="画像2">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern03.png" alt="画像3">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern04.png" alt="画像4">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern05.png" alt="画像4">
+    </button>
+
+  </div>
+
+</div>
+    ・作品名：「 猛禽竜 」（英名：「Eagle Wyvern」）<br>
     ・作者名：由貴（よしき）<br>
     ・制作年月：２０２５年１０月〜２０２６年３月<br>
     ・技法 / 素材 / 仕様：デジタル造形 / ABS / 全身彫刻<br>
@@ -50,8 +101,7 @@
     <br>２０２５年１０月から制作を開始し、翌年３月にかけて制作。<br>
     猛禽類を爬虫類とのハイブリッド生物として新たにデザインしました。
     竜という架空性がありながらも、外見や体色を含め、既存の鷲やトカゲを思わせるものとなっています。
-    視力が完全に退化しつつも、その土地に根付く強靭な生物として猛禽竜を新たな生物として描いています。
-    私の手掛ける最初の全身造形作品となります。<br>
+    視力が完全に退化しつつも、その土地に根付く強靭な生物として猛禽竜を存在感のあるリアルな架空生物として描いています。<br>
     ぜひ、細部までご覧下さい。
       </div>
     </div>
@@ -59,7 +109,7 @@
     <div class="contents_01"> 
       <p>ー <span class="standard_title">SCULPT</span> ー</p>
       <div class="message">
-      <img src="../work_img/bw_image_01.png" alt="2" class="product">
+      <img src="../product_image/bw_image_01.png" alt="2" class="normal_img">
       <br>本作品は、猛禽類を爬虫類とのハイブリッド生物である猛禽竜という新たな生物として描いています。
       初の全身造形作品ということもあり、全体的に探り探りで作業を進めました。
       全身を覆う鷲のような羽の造形は、どのようにすれば立体物として成立する形状になるか・羽の質感が伝わるものになるかの2点をよく考え造形しました。
@@ -70,29 +120,22 @@
     </div>
 
     <div class="contents_01"> 
-      <p>ー <span class="standard_title">FROM SCULPTURE TO DESIGN</span> ー</p>
+      <p>ー <span class="standard_title">DESIGN</span> ー</p>
       <div class="message">
       <br>作品を制作するにあたり、まず基本的には造形するもののデザインを決定する必要があると思います。
       しかし、私は敢えて造形からデザインを考えていく手法をとりました。
-      個人的に実際に造形で様々な形をラフにとり、そこから良いと感じたものをデザインとして詰めていくという
-      手法がやりやすく、また立体物としての映えるアングルや実際のイメージが想像しやすいと感じたためです。<br>
-      <img src="../work_img/birdwyvern_full_color.png" alt="2" class="product">
+      個人的に実際に造形で様々な形をラフにとり、そこで良いと感じたものをデザインとして詰めていくという
+      手法がやりやすく、また立体物として映えるアングルや実際のイメージが想像しやすいと感じたためです。<br>
+      <img src="../work_img/birdwyvern_full_color.png" alt="2" class="normal_img">
       <br>
       上図はラフ造形から良い案を抜粋し、それを2D上でトレースし、ブラッシュアップしたデザイン画になります。
       トレース時はもちろん、簡素な形状でしたがそれを元に足りない部分やあった方が良いものをトレース画に追記していき、
       現在の正式なデザインへと至りました。また、この段階で彩色も決まりました。
       没案として、閉塞感を全面に押し出したような暗い彩色のものもありましたが、生物としての馴染み深さや実在感といった点で
-      あまりにも現実離れしすぎているように見えると感じたため、図のような鷲のような彩色になりました。
+      あまりにも現実離れしすぎているように見えると感じたため、図の鷲のような彩色になりました。
       <br>
       </div>
     </div>
-
-    <div class="contents_01"> 
-      <p>ー <span class="standard_title">COMING SOON ・・・</span> ー</p>
-      <div class="message">
-      </div>
-    </div>
-
 
     <br><br><br><br>
   </div>

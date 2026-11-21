@@ -90,7 +90,7 @@ h1 {
   left: 20px;
   width: 45px;
   height: 45px;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: steelblue;
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 50%;
   z-index: 100;
@@ -102,7 +102,7 @@ h1 {
 }
 
 .back-btn:hover {
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: rgb(57, 108, 149);
 }
 
 /* 矢印（＜）の描画 */
@@ -110,8 +110,8 @@ h1 {
   display: block;
   width: 10px;
   height: 10px;
-  border-top: 2px solid #ffffff;
-  border-left: 2px solid #ffffff;
+  border-top: 4px solid #ffffff;
+  border-left: 4px solid #ffffff;
   transform: rotate(-45deg);
   margin-left: 3px;
 }

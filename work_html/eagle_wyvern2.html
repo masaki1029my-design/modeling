@@ -6,9 +6,23 @@
   <title>作品詳細</title>
   <link rel="stylesheet" href="../work_css/eagle_wyvern.css"><link rel="stylesheet" href="../work_css/common.css">
 </head>
-<script src="jquery.js"></script>
+<script src="../jquery.js"></script>
 <script>
   $(function() {
+    // 作品画像の切り替え
+    $('.thumbnail').on('click', function() {
+
+    // 選択されたサムネイルの画像パスを取得
+      var imageSrc = $(this).find('img').attr('src');
+
+    // 大きな画像を変更
+      $('#main-product-image').attr('src', imageSrc);
+
+    // 選択状態を変更
+      $('.thumbnail').removeClass('active');
+      $(this).addClass('active');
+
+    });
 
     // ハンバーガーメニュー開閉
     $('.hamburger-btn').on('click', function() {
@@ -36,8 +50,43 @@
   <div class="main-content">
     <div id="profile">
     <p>ー <span class="standard_title">BASIC INFORMATION</span> ー</p>
-    <img src="../product_image/re_eagle_wyvern.png" alt="eaglewyvern"><br>
-    ・作品名：「　猛禽竜２　」（英名：「Eagle Wyvern２」）<br>
+<div class="product-gallery">
+
+  <!-- 大きく表示する画像 -->
+  <div class="product-gallery-main">
+    <img
+      id="main-product-image"
+      src="../product_image/eagle_wyvern2.png"
+      alt="猛禽竜"
+    >
+  </div>
+
+  <!-- サムネイル一覧 -->
+  <div class="product-gallery-thumbnails">
+
+    <button class="thumbnail active" type="button">
+      <img src="../product_image/eagle_wyvern2.png" alt="画像1">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern2_02.png" alt="画像2">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern2_03.png" alt="画像3">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern2_04.png" alt="画像4">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/eagle_wyvern2_05.png" alt="画像4">
+    </button>
+
+  </div>
+</div>
+    ・作品名：「 猛禽竜２ 」（英名：「Eagle Wyvern２」）<br>
     ・作者名：由貴（よしき）<br>
     ・制作年月：２０２６年８月〜２０２６年９月<br>
     ・技法 / 素材 / 仕様：デジタル造形 / ABS / 全身彫刻<br>
@@ -70,8 +119,9 @@
 
     <div class="contents_01"> 
       <p>ー <span class="standard_title">RESCULPT</span> ー</p>
+      <img src="../product_image/20261008birdwyvern 4.png">
       <div class="message">
-      <br>デザインの変更に伴い、既存の猛禽竜の3Dモデルを一から作り直すことにしました。
+      デザインの変更に伴い、既存の猛禽竜の3Dモデルを一から作り直すことにしました。
       前回のサイズ感や自身の技術ではできなかった表現を新たに追加し、再び細部の掘り込みに注力しました。
       細部のみならず、新デザインの考案と並行して全体的なシルエット（形状）に関しても再度見直しを行い、
       より生物として美しくかつ強靭さが表れるようなものに仕上げています。
@@ -80,13 +130,6 @@
       <br>
       </div>
     </div>
-
-    <div class="contents_01"> 
-      <p>ー <span class="standard_title">COMING SOON ・・・</span> ー</p>
-      <div class="message">
-      </div>
-    </div>
-
 
     <br><br><br><br>
   </div>
