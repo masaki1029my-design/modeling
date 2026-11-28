@@ -263,8 +263,14 @@ p{
 }
 
 /*作品カードの背景画像設定*/
+.sky_fish_wyvern-card {
+  --card-bg: url("../");
+}
 .eagle-card {
   --card-bg: url("../card_background/eaglewyvern_midashi.png");
+}
+.eagle_prototype-card {
+  --card-bg: url("../card_background/Eaglewyvern-prototype_midashi.png");
 }
 .eagle-card2 {
   --card-bg: url("../card_background/eaglewyvern_midashi2.png");
@@ -314,8 +320,14 @@ p{
   }
 
   /*iphone用作品カードの背景画像設定*/
+  .sky_fish_wyvern-card {
+  --card-bg: url("../");
+  } 
   .eagle-card {
     --card-bg: url("../card_background/eaglewyvern_midashi_iphone.png");
+  }
+  .eagle_prototype-card {
+    --card-bg: url("../card_background/Eaglewyvern-prototype_midashi_iphone.png");
   }
   .eagle-card2 {
     --card-bg: url("../card_background/eaglewyvern_midashi2_iphone.png");

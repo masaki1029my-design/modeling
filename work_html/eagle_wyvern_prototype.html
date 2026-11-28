@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品詳細</title>
+  <link rel="stylesheet" href="../work_css/eagle_wyvern.css"><link rel="stylesheet" href="../work_css/common.css">
+</head>
+<script src="../jquery.js"></script>
+<script>
+  $(function() {
+    // 作品画像の切り替え
+    $('.thumbnail').on('click', function() {
+
+    // 選択されたサムネイルの画像パスを取得
+      var imageSrc = $(this).find('img').attr('src');
+
+    // 大きな画像を変更
+      $('#main-product-image').attr('src', imageSrc);
+
+    // 選択状態を変更
+      $('.thumbnail').removeClass('active');
+      $(this).addClass('active');
+
+    });
+
+    // ハンバーガーメニュー開閉
+    $('.hamburger-btn').on('click', function() {
+      $(this).toggleClass('active');
+      $('.nav-menu').toggleClass('active');
+    });
+
+    // アコーディオンメニュー開閉
+    $('.arrow-btn').on('click', function(e) {
+      e.stopPropagation();
+      $(this).toggleClass('open');
+      $(this).closest('.has-submenu').find('.submenu').slideToggle(300);
+    });
+
+  });
+</script>
+<body>
+
+  <!-- ★追加: 画面左上 戻るボタン -->
+  <a href="javascript:history.back();" class="back-btn" aria-label="前のページに戻る">
+    <span></span>
+  </a>
+
+  <!-- ★ここから下を <div class="main-content"> で囲む -->
+  <div class="main-content">
+    <div id="profile">
+    <p>ー <span class="standard_title">BASIC INFORMATION</span> ー</p>
+<!-- 作品画像ギャラリー -->
+<div class="product-gallery">
+
+  <!-- 大きく表示する画像 -->
+  <div class="product-gallery-main">
+    <img
+      id="main-product-image"
+      src="../product_image/Eaglewyvern-prototype.png"
+      alt="猛禽竜"
+    >
+  </div>
+
+  <!-- サムネイル一覧 -->
+  <div class="product-gallery-thumbnails">
+
+    <button class="thumbnail active" type="button">
+      <img src="../product_image/Eaglewyvern-prototype.png" alt="画像1">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/Eaglewyvern-prototype 1.png" alt="画像2">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/Eaglewyvern-prototype 2.png" alt="画像3">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/Eaglewyvern-prototype 3.png" alt="画像4">
+    </button>
+
+    <button class="thumbnail" type="button">
+      <img src="../product_image/Eaglewyvern-prototype 4.png" alt="画像4">
+    </button>
+
+  </div>
+
+</div>
+    ・作品名：「 猛禽竜（プロトタイプ） 」（英名：「Eagle Wyvern（Test）」）<br>
+    ・作者名：由貴（よしき）<br>
+    ・制作年月：２０２５年１０月〜１２月<br>
+    ・販売価格：なし<br>
+    ・技法 / 素材 / 仕様：デジタル造形 / ABS / 全身彫刻<br>
+    ・寸法（本体サイズ）：１４９×１１１×７７（mm）
+    </div>
+
+    <div class="contents_01"> 
+      <p>ー <span class="standard_title">WORK SUMMARY</span> ー</p>
+      <div class="message">
+    <br>２０２５年１０月から制作を開始し、同年１２月にかけて制作。<br>
+    猛禽類を爬虫類とのハイブリッド生物として新たにデザインしました。
+    今回は正式版に向けてのプロトタイプモデルとなっています。
+    そのため、デザインや造形表現には正式版との差異が生じていますが、サイズ感や出力時の質感等を検討するためのモデルとなります。
+    このモデルを通じ、正式版に向けデザインの改善/修正、造形表現/質感の向上といったブラッシュアップに取り組んでいく段取りです。
+      </div>
+    </div>
+
+    <div class="contents_01"> 
+      <p>ー <span class="standard_title">TEST MODEL</span> ー</p>
+      <div class="message">
+      <br>先述した通り、本作は正式版「猛禽竜」のプロトタイプ/テストモデルです。
+      正式版に際して、プロトタイプモデルを制作することで出力時のサイズ感・質感/造形表現・バランス等を検討します。
+      本作は3Dプリンターを用いた最初の立体全身造形作品であったため、パーツの分割/はまり具合等の検証にもこのプロトタイプはとても役立ちました。
+      </div>
+    </div>
+
+</body>
+</html>
