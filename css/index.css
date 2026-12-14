@@ -37,6 +37,11 @@ h2{
   padding-bottom: 50px;
   line-height: 35px;
 }
+.desktop{
+  background-image: url("");
+  background-color: royalblue;
+  padding: 15px;
+}
 
 img{
   margin-top: 20px;
@@ -240,7 +245,7 @@ p{
 
 .work-card-volume {
   color: black;
-  font-size: 12px;
+  font-size: 15px;
   letter-spacing: 1.5px;
   text-shadow: 0 2px 2px rgba(0, 0, 0, 0);
 }
